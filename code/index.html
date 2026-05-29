@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trắc nghiệm Tiếng Việt Thực Hành</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header class="app-header">
+      <h1>Trắc nghiệm Tiếng Việt Thực Hành</h1>
+      <p class="subtitle">Chọn loại bài tập, trộn lẫn và luyện trắc nghiệm</p>
+    </header>
+
+    <!-- Màn hình chọn -->
+    <section id="setup" class="card">
+      <p class="lead">Chọn loại bài tập (có thể trộn nhiều loại):</p>
+      <div id="cat-list" class="cat-list"></div>
+
+      <p class="lead gap">Số câu mỗi lượt:</p>
+      <div class="count-list">
+        <label><input type="radio" name="count" value="10" checked> 10</label>
+        <label><input type="radio" name="count" value="20"> 20</label>
+        <label><input type="radio" name="count" value="30"> 30</label>
+        <label><input type="radio" name="count" value="all"> Tất cả</label>
+      </div>
+
+      <p id="setup-msg" class="msg"></p>
+      <button id="start-btn" class="btn primary block">Bắt đầu</button>
+      <p class="bank-info" id="bank-info"></p>
+    </section>
+
+    <!-- Màn hình quiz -->
+    <section id="quiz" class="card hidden">
+      <div class="bar">
+        <span id="progress"></span>
+        <span id="score-live" class="score"></span>
+      </div>
+      <div id="progress-bar"><div id="progress-fill"></div></div>
+
+      <span id="q-cat" class="chip"></span>
+      <p id="q-prompt" class="q-prompt"></p>
+      <blockquote id="q-body" class="q-body"></blockquote>
+      <div id="options" class="options"></div>
+      <div id="explain" class="explain hidden"></div>
+      <button id="next-btn" class="btn primary block hidden">Câu tiếp →</button>
+    </section>
+
+    <!-- Màn hình kết quả -->
+    <section id="result" class="card hidden">
+      <h2>Kết quả</h2>
+      <p id="result-score" class="result-score"></p>
+      <p id="result-pct" class="result-pct"></p>
+      <div id="review"></div>
+      <button id="restart-btn" class="btn primary block">Làm lại</button>
+    </section>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
